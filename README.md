@@ -4,7 +4,7 @@
 
 I build responsive, user-focused web applications and interactive dashboards. Focused on clean architecture, REST API integrations, and shipping live, accessible products.
 
-🌐 **[View My Live Portfolio](https://github.io)**
+🌐 **[View My Live Portfolio](https://goswanasive-coder.github.io/github.io)**
 
 ---
 
